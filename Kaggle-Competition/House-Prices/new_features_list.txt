@@ -1,0 +1,22 @@
+New Features Created:
+---------------------
+1. TotalSF
+2. TotalBathrooms
+3. TotalPorchSF
+4. TotalRoomsAboveGround
+5. TotalQualityScore
+6. FinishedVsUnfinished
+7. BasementRatio
+8. Slope_to_LotArea
+9. Garage_to_LivingArea
+10. HouseAge
+11. YearsSinceRemodel
+12. WasRemodeled
+13. GarageAge
+14. HasGarage
+15. HasPool
+16. HasPorch
+17. IsRemodeled
+18. Quality_x_Condition
+19. Baths_x_Bedrooms
+20. OverallQual_Squared
